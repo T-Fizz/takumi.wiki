@@ -1,13 +1,12 @@
-
-**User Guide**
+**User Guides**
 - [[Getting Started]]
+- [[Onboarding Existing Project]]
 - [[Commands]]
 - [[Configuration]]
 - [[AI Skills]]
-- [[Onboarding Existing Project]]
 
-**Developer Guide**
+**Developer Docs**
 - [[Architecture]]
 - [[Packages]]
-- [[Contributing]]
 - [[Testing]]
+- [[Contributing]]
