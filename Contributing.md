@@ -101,4 +101,4 @@ Key rules:
 
 ## License
 
-[GNU Affero General Public License v3.0 (AGPLv3)](https://github.com/T-Fizz/takumi/blob/main/LICENSE) — contributions are accepted under the same license.
+[GNU Affero General Public License v3.0 (AGPLv3)](../../LICENSE) — contributions are accepted under the same license.
