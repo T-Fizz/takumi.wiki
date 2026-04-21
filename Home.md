@@ -1,8 +1,6 @@
 # Takumi
 
-An AI-native workspace orchestrator that gives agents the build context,
-dependency awareness, and diagnostic tools they need to operate on
-polyglot projects correctly.
+An AI-aware, language-agnostic workspace builder.
 
 ## User Guides
 
@@ -10,7 +8,7 @@ polyglot projects correctly.
 - [[Onboarding Existing Project]]
 - [[Commands]]
 - [[Configuration]]
-- [[AI Skills]]
+- [[Ai Skills]] — Agent setup & MCP integration
 
 ## Developer Docs
 

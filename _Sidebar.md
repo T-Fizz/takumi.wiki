@@ -3,7 +3,7 @@
 - [[Onboarding Existing Project]]
 - [[Commands]]
 - [[Configuration]]
-- [[AI Skills]]
+- [[Ai Skills|AI Agent Setup]]
 
 **Developer Docs**
 - [[Architecture]]
