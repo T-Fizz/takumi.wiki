@@ -98,7 +98,7 @@ Once configured, Claude Code can call `takumi_build`, `takumi_test`, `takumi_dia
 
 ## Next Steps
 
-- [Onboarding an Existing Project](onboarding-existing-project.md) — add Takumi to code you already have
-- [Commands Reference](commands.md) — every command and flag
-- [Configuration Reference](configuration.md) — all three config file formats
-- [AI Skills](ai-skills.md) — using AI-powered workspace tools and MCP integration
+- [Onboarding an Existing Project](onboarding-existing-project) — add Takumi to code you already have
+- [Commands Reference](commands) — every command and flag
+- [Configuration Reference](configuration) — all three config file formats
+- [AI Skills](ai-skills) — using AI-powered workspace tools and MCP integration
