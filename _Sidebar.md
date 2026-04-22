@@ -7,6 +7,7 @@
 
 **Developer Docs**
 - [[Architecture]]
+- [[Benchmarks]]
 - [[Packages]]
 - [[Testing]]
 - [[Contributing]]

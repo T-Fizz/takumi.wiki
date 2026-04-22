@@ -13,6 +13,7 @@ An AI-aware, language-agnostic workspace builder.
 ## Developer Docs
 
 - [[Architecture]]
+- [[Benchmarks]] — Performance results by version
 - [[Packages]]
 - [[Testing]]
 - [[Contributing]]
